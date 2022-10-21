@@ -29,3 +29,7 @@
 * DELETE api/favorites/{id} - Trenutno ulogovani korisnik brise recept iz favorita
 ## LogController
 * GET api/log - Pregledanje Audit Logova
+## MessageController
+* GET api/message - Pregled svih poslatih poruka
+* POST api/message - Slanje poruke
+* DELETE api/message/{id} - Brisanje poruke
